@@ -1,0 +1,34 @@
+.container{
+    width: 654px;
+    text-align: center;
+    font-family: system-ui;
+    color: white;
+    font-weight: 500;
+    margin: auto;
+}
+
+.title{
+    height: 50px;
+    background: #f25;
+
+    font-size: 30px;
+}   
+
+span{
+    color: #fa0;
+    font-size: 30px;
+}
+
+.square{
+    width: 200px;
+    height: 200px;
+    background: #f25;
+    float: left;
+    margin: 5px;
+    font-size: 100px;
+}
+
+.square:hover{
+    background: black;
+    cursor: pointer;
+}
